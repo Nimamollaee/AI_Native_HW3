@@ -1,0 +1,17 @@
+**
+!requirements.txt
+!app/
+!app/**
+!prompts/
+!prompts/**
+!evals/
+!evals/**
+!evidence/
+!evidence/v6-offline/
+!evidence/v6-offline/**
+!container.py
+**/__pycache__/
+**/*.pyc
+**/pass.txt
+**/.env*
+**/*.key
